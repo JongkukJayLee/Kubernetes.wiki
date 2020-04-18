@@ -1,5 +1,7 @@
 Welcome to the Kubernetes wiki!
 
+![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/pharmasync1.jpg)
+
 
 ```
 JongkukL@LDM-JONGKUK MINGW64 /c/Kube
