@@ -1,7 +1,8 @@
 Welcome to the Kubernetes wiki!
 
-![pc1](https://github.com/JongkukJayLee/ProductCertification/blob/master/images/pharmasync1.jpg)
+Obtain ApiKey
 
+![pc1](https://github.com/JongkukJayLee/Kubernetes/blob/master/images/k3.jpg)
 
 ```
 JongkukL@LDM-JONGKUK MINGW64 /c/Kube
@@ -65,9 +66,12 @@ $
 
 Push Docker Image to IBM Cloud
 
-```
-PS C:\dev\SpringBoot\cloudfilemanager-api> docker ps                                                                                                                                           CONTAINER ID        IMAGE                         COMMAND                  CREATED             STATUS              PORTS                     NAMES
-a1aae853b5f5        cloudfilemanager-api:latest   "java -jar /opt/app/…"   13 minutes ago      Up 13 minutes       0.0.0.0:32774->8040/tcp   adoring_franklin
-PS C:\dev\SpringBoot\cloudfilemanager-api> docker tag d91844bc5c61 us.icr.io/productcert/cloudfilemanager-api                                                                                  PS C:\dev\SpringBoot\cloudfilemanager-api> docker push us.icr.io/productcert/cloudfilemanager-api                                                                                              The push refers to repository [us.icr.io/productcert/cloudfilemanager-api]
-5c98acdf1763: Pushed                                                                                                                                                                           e55c03046d7d: Pushed                                                                                                                                                                           26523d50c848: Pushed                                                                                                                                                                           85fa6e80789c: Pushed                                                                                                                                                                           16542a8fc3be: Pushed                                                                                                                                                                           6597da2e2e52: Pushed                                                                                                                                                                           977183d4e999: Pushed                                                                                                                                                                           c8be1b8f4d60: Pushed                                                                                                                                                                           latest: digest: sha256:be2504825c09ed56f08082d532f1b551c6f1e550943adb2d5982b9cc0248ca33 size: 2000
-```
+![pc1](https://github.com/JongkukJayLee/Kubernetes/blob/master/images/k1.jpg)
+
+Check image on IBM Cloud
+
+![pc1](https://github.com/JongkukJayLee/Kubernetes/blob/master/images/k2.jpg)
+
+
+
+
