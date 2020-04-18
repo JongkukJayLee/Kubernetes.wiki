@@ -63,7 +63,7 @@ $
 
 Push Docker Image to IBM Cloud
 
-```cmd
+```
 PS C:\dev\SpringBoot\cloudfilemanager-api> docker ps                                                                                                                                           CONTAINER ID        IMAGE                         COMMAND                  CREATED             STATUS              PORTS                     NAMES
 a1aae853b5f5        cloudfilemanager-api:latest   "java -jar /opt/app/…"   13 minutes ago      Up 13 minutes       0.0.0.0:32774->8040/tcp   adoring_franklin
 PS C:\dev\SpringBoot\cloudfilemanager-api> docker tag d91844bc5c61 us.icr.io/productcert/cloudfilemanager-api                                                                                  PS C:\dev\SpringBoot\cloudfilemanager-api> docker push us.icr.io/productcert/cloudfilemanager-api                                                                                              The push refers to repository [us.icr.io/productcert/cloudfilemanager-api]
