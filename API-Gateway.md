@@ -8,3 +8,6 @@ https://www.ibm.com/cloud/garage/dte/tutorial/apic-dev-jam-series-lab-1-create-a
 
 API Gateway explained
 https://www.youtube.com/watch?v=8WuVBbXsHzg
+
+IBM API Management: End-to-end demo, Part 1
+https://www.youtube.com/watch?v=Oj0rffW5apg
