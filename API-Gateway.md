@@ -5,3 +5,6 @@ https://cloud.ibm.com/docs/api-gateway?topic=api-gateway-getting-started
 
 Tutrials
 https://www.ibm.com/cloud/garage/dte/tutorial/apic-dev-jam-series-lab-1-create-and-secure-api/
+
+API Gateway explained
+https://www.youtube.com/watch?v=8WuVBbXsHzg
