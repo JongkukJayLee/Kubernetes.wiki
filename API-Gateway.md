@@ -11,3 +11,6 @@ https://www.youtube.com/watch?v=8WuVBbXsHzg
 
 IBM API Management: End-to-end demo, Part 1
 https://www.youtube.com/watch?v=Oj0rffW5apg
+
+Inside IBM API Connect Version 5: An end-to-end demo
+https://www.youtube.com/watch?v=hCvUYd67rbI
