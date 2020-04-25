@@ -6,6 +6,9 @@ https://cloud.ibm.com/docs/api-gateway?topic=api-gateway-getting-started
 **Cloud Computing with IBM Bluemix**
 https://www.linkedin.com/learning/cloud-computing-with-ibm-bluemix/welcome?u=2169170
 
+**ibm cloud**
+https://proquestcombo-safaribooksonline-com.ezproxy.torontopubliclibrary.ca/search?q=ibm%20cloud
+
 Tutrials
 https://www.ibm.com/cloud/garage/dte/tutorial/apic-dev-jam-series-lab-1-create-and-secure-api/
 
