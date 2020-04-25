@@ -14,3 +14,8 @@ https://www.youtube.com/watch?v=Oj0rffW5apg
 
 Inside IBM API Connect Version 5: An end-to-end demo
 https://www.youtube.com/watch?v=hCvUYd67rbI
+
+[MSA] 스프링 클라우드(4) - API 게이트웨이를 사용한 라우팅과 필터링
+
+https://12bme.tistory.com/509
+
