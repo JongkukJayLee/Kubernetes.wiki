@@ -1,5 +1,9 @@
+IBM Z Integration Guide for the Hybrid Cloud and API Economy
+============================================================
 
 4.7 IBM API Connect
+-------------------
+
 https://proquestcombo-safaribooksonline-com.ezproxy.torontopubliclibrary.ca/book/operating-systems-and-server-administration/virtualization/9780738456775/chapter-3dot-hybrid-integration-architecture-considerations/ww461110_html?query=((IBM+Cloud+API+Gateway))#X2ludGVybmFsX0h0bWxWaWV3P3htbGlkPTk3ODA3Mzg0NTY3NzUlMkZ3dzQ5ODQ4N19odG1sJnF1ZXJ5PSgoSUJNJTIwQ2xvdWQlMjBBUEklMjBHYXRld2F5KSk=
 
 
