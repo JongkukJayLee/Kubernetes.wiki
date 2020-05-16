@@ -1,8 +1,10 @@
 ![pc1](https://github.com/JongkukJayLee/Kubernetes/blob/master/images/OpenShift/os1.jpg)
 
-Out-of-box experience: how fast source code can be deployed to production
+__Out-of-box experience__: how fast source code can be deployed to production
 
-OpenShift > GKE > Kubernetes
+OpenShift - once deciding the running environment and the approaching GIT address, then we can immediately deploy source code.
+
+__OpenShift > GKE > Kubernetes__
 
 App Store:
 
