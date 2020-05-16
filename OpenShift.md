@@ -1,3 +1,26 @@
+OpenShift
+=========
+
+Jay's Container 이야기 ... 그리고 OpenShift 4
+--------------------------------------------
+
+Youtube URL: 
+
+https://www.youtube.com/watch?v=_QneATfeew4&feature=youtu.be&fbclid=IwAR0AV2ZyO7WNqBEbwe0vD2YpWkDcZEm3hupZtIPGqvNGsz_bcbZqPW-wfhg
+
+Doc: https://docs.google.com/presentation/d/1e2WeJ65wvl1m9DgQ1eFzr7c2BCOo6z2rAVdyb9-2f5U/edit?fbclid=IwAR10TG2g1LHyN-75YvEDo4lCAsFml4Bk_I0LwkLDbGTDl3ETPMdunA1J02k#slide=id.p
+
+
+
+
+
+
+
+
+
+
+
+
 ![pc1](https://github.com/JongkukJayLee/Kubernetes/blob/master/images/OpenShift/os1.jpg)
 
 __Out-of-box experience__: how fast source code can be deployed to production
