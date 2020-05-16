@@ -18,15 +18,21 @@ __CI/CD:__ OpenShift and GKE provide scripts to build pipeline; on the other han
 
 __Monitoring__:
 
-Cockpit - A Powerful Tool to Monitor and Administer Multiple Linux Servers Using a Web Browser
+Cockpit - helps us to view performance and logging data on web console
+
+A Powerful Tool to Monitor and Administer Multiple Linux Servers Using a Web Browser
 
 https://www.tecmint.com/cockpit-monitor-multiple-linux-servers-via-web-browser/
 
-Heaster - an acronym for three major open source projects: __Elasticsearch__, __Fluentd__ and __Kibana__. ... Fluentd to receive, clean and parse the log data. Kibana lets users visualize data with charts and graphs in Elasticsearch.
+Heaster - collects performance and logging data
+
+an acronym for three major open source projects: __Elasticsearch__, __Fluentd__ and __Kibana__. ... Fluentd to receive, clean and parse the log data. Kibana lets users visualize data with charts and graphs in Elasticsearch.
 
 https://medium.com/@yobitelcommunications/efk-kubernetes-stack-in-cloud-native-way-scope-about-retail-industry-77c526402a27
 
-Hawkular - Open Source Monitoring Components.
+Hawkular - receive and store data on Casandra db and alert in abnormal cases 
+
+Open Source Monitoring Components.
 
 https://www.hawkular.org/
 
