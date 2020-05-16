@@ -12,7 +12,7 @@ OpenShift has App Gallery, which shows the building applications in pages and pr
 
 Source to Image: provides containerising function, convert source code to image to deploy
  
-
+![pc1](https://github.com/JongkukJayLee/Kubernetes/blob/master/images/OpenShift/os2.jpg)
 
 
 
