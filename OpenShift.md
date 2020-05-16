@@ -1,4 +1,4 @@
-![pc1](https://github.com/JongkukJayLee/Kubernetes/blob/master/images/k3.jpg)
+![pc1](https://github.com/JongkukJayLee/Kubernetes/blob/master/images/OpenShift/os1.jpg)
 
 Out-of-box experience: how fast source code can be deployed to production
 
