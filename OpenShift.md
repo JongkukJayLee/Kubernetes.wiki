@@ -10,14 +10,13 @@ https://www.youtube.com/watch?v=_QneATfeew4&feature=youtu.be&fbclid=IwAR0AV2ZyO7
 
 Doc: https://docs.google.com/presentation/d/1e2WeJ65wvl1m9DgQ1eFzr7c2BCOo6z2rAVdyb9-2f5U/edit?fbclid=IwAR10TG2g1LHyN-75YvEDo4lCAsFml4Bk_I0LwkLDbGTDl3ETPMdunA1J02k#slide=id.p
 
-__Presentation book: __
+__Online lecture:__
 
 https://learn.openshift.com/?fbclid=IwAR2biu85T_opD0OlNzxqDcWb6G4LdclYy5z8Kn6dzwEjSqWd9J7neeAdfMY
 
-__Operator book: __
+__Operator book:__
 
 https://github.com/JongkukJayLee/Kubernetes/blob/master/docs/cl-oreilly-kubernetes-operators-ebook-f21452-202001-en_2.pdf
-
 
 
 Kubernetes를 이용한 서비스 구축과 Openshift - 이준호
