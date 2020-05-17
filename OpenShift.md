@@ -62,7 +62,13 @@ Open Source Monitoring Components.
 https://www.hawkular.org/
 
 
+BOOK
+====
 
+Learn OpenShift
+---------------
+
+https://proquestcombo-safaribooksonline-com.ezproxy.torontopubliclibrary.ca/book/software-engineering-and-development/9781788992329
 
 
 
